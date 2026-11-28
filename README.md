@@ -11,10 +11,10 @@ half takes one small CNN through the whole path: training, quantization and depl
 
 ```
 Lecture_1/
-  AI_Embedded_EN.pptx           slides, part 1 and part 2
+  AI_Embedded_1.pptx           slides, part 1 and part 2
   mnist_stm32n6/                demo: a CNN on the NPU of the STM32N6570-DK board
 Lecture_2/
-  From network to board training and deployment for Edge AI.pptx   slides
+  AI_Embedded_2.pptx   slides
   Example_codes/                Python code of the live demos (training, quantization)
 ```
 
@@ -22,9 +22,9 @@ Lecture_2/
 
 | Block | Slides | Topics | Code |
 |---|---|---|---|
-| **Lecture 1 · Part 1** — How a neural network learns | `AI_Embedded_EN.pptx`, 1–36 | deep learning, the neuron, layers, softmax, loss, gradient descent, backpropagation, epochs, overfitting, inference | — |
-| **Lecture 1 · Part 2** — Neural networks on embedded systems | `AI_Embedded_EN.pptx`, 37–47 | why edge, hardware families (MCU, NPU, GPU, FPGA, ASIC), quantization, pruning, distillation, the deployment workflow, **live demo on STM32N6** | `Lecture_1/mnist_stm32n6` |
-| **Lecture 2** — Training, quantization and deployment for Edge AI | `From network to board….pptx`, 1–47 | CNNs, TinyCNN, training and overfitting, early stopping, regularization, distillation, quantization from FP32 to INT2, PTQ and QAT, deployment on MCU, FPGA, GPU and NPU, **live demos in Python** | `Lecture_2/Example_codes` |
+| **Lecture 1 · Part 1** — How a neural network learns | `AI_Embedded_1.pptx`, 1–36 | deep learning, the neuron, layers, softmax, loss, gradient descent, backpropagation, epochs, overfitting, inference | — |
+| **Lecture 1 · Part 2** — Neural networks on embedded systems | `AI_Embedded_1.pptx`, 37–47 | why edge, hardware families (MCU, NPU, GPU, FPGA, ASIC), quantization, pruning, distillation, the deployment workflow, **live demo on STM32N6** | `Lecture_1/mnist_stm32n6` |
+| **Lecture 2** — Training, quantization and deployment for Edge AI | `AI_Embedded_2.pptx`, 1–47 | CNNs, TinyCNN, training and overfitting, early stopping, regularization, distillation, quantization from FP32 to INT2, PTQ and QAT, deployment on MCU, FPGA, GPU and NPU, **live demos in Python** | `Lecture_2/Example_codes` |
 
 ## The two case studies
 
