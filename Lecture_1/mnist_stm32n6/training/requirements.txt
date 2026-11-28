@@ -1,0 +1,7 @@
+# Training environment for MNIST CNN -> STM32N6570-DK (Neural-ART NPU)
+# Python 3.10 (TensorFlow non supporta ancora 3.14 al momento della scrittura)
+
+tensorflow==2.15.0
+numpy==1.26.4
+matplotlib==3.8.4
+pillow==10.3.0

@@ -1,0 +1,22 @@
+# Output di build
+firmware/build/
+firmware/build_flash/
+firmware/fsbl/build/
+firmware/ai_workspace/
+firmware/ws_cpu/
+
+# Training: dataset scaricato e modelli intermedi rigenerabili
+training/data/
+training/models/*.h5
+training/models/mnist_cnn_float.tflite
+.venv/
+__pycache__/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Generati da train.py e stedgeai, non necessari al build
+training/models/model_summary.txt
+training/models/training_curves.png
+firmware/ai_model/*.raw
